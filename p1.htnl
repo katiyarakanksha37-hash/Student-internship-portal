@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Internship Portal</h1>
+    <input type="text" id="search" placeholder="Search internships">
+</header>
+
+<section class="hero">
+    <h2>Find Your Dream Internship</h2>
+    <p>Explore opportunities from top companies.</p>
+</section>
+
+<section class="cards" id="cards">
+    <div class="card">
+        <h3>Web Development</h3>
+        <p>Frontend Internship</p>
+    </div>
+
+    <div class="card">
+        <h3>Data Science</h3>
+        <p>Python Internship</p>
+    </div>
+
+    <div class="card">
+        <h3>Machine Learning</h3>
+        <p>AI Internship</p>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
